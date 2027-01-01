@@ -59,7 +59,6 @@ The following results are recorded in the model comparison output:
 | Random Forest | 0.6621 | 0.6037 | 0.5780 | 0.6319 |
 | SVC | 0.6568 | 0.7107 | 0.5747 | 0.9309 |
 
-*Note: These are the recorded model comparison results. The best-performing model depends on the evaluation metric and business objective.*
 
 ### Prediction Strategy
 
